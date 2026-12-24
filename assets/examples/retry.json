@@ -1,0 +1,10 @@
+{
+  "start":"send","scenes":["send","timeout","reconciled","duplicate"],
+  "goals":["reconciled"],"losses":["duplicate"],
+  "resources":{"charges":[0,0,2]},
+  "actions":[
+    {"id":"lost_receipt","from":"send","to":"timeout","delta":{"charges":1}},
+    {"id":"repeat_same_key","from":"timeout","to":"reconciled"},
+    {"id":"new_order_key","from":"timeout","to":"duplicate","delta":{"charges":1}}
+  ]
+}

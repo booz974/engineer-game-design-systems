@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineer Game Design Systems"
+  short_description: "Design, implement and test games and learning systems"
+  default_prompt: "Use $engineer-game-design-systems to design and verify a playable learning loop with a meaningful decision and a safe resume path."

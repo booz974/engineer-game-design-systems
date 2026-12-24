@@ -1,0 +1,11 @@
+{
+  "start":"office","scenes":["office","hearing","resolved"],
+  "goals":["resolved"],"losses":[],
+  "resources":{"date":[0,0,1],"receipt":[0,0,1]},
+  "actions":[
+    {"id":"inspect_record","from":"office","to":"office","max":{"date":0},"delta":{"date":1}},
+    {"id":"interview","from":"office","to":"office","max":{"receipt":0},"delta":{"receipt":1}},
+    {"id":"present","from":"office","to":"hearing","min":{"date":1,"receipt":1}},
+    {"id":"explain_sequence","from":"hearing","to":"resolved"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "start":"order", "scenes":["order","rent","settled","shortfall"],
+  "goals":["settled"], "losses":["shortfall"],
+  "resources":{"cash":[0,4,12],"due":[0,0,8]},
+  "actions":[
+    {"id":"invoice","from":"order","to":"rent","delta":{"due":8}},
+    {"id":"discount_for_cash","from":"order","to":"rent","delta":{"cash":6}},
+    {"id":"factor","from":"rent","to":"rent","min":{"due":8},"delta":{"due":-8,"cash":5}},
+    {"id":"pay_rent","from":"rent","to":"settled","min":{"cash":7},"delta":{"cash":-7}},
+    {"id":"miss","from":"rent","to":"shortfall","max":{"cash":6}}
+  ]
+}
